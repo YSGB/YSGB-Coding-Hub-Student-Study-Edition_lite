@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Feedback</title>
+</head>
+<body>
+    <header>
+        <h3>Dear Student, Welcome to YSGB Coding Hub!</h3>
+        <p>Dear Student, Welcome! A Beginner-Friendly Coding Resource &amp; Study Portal for Students</p>
+        <hr>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="study.html">Study Hub</a> |
+            <a href="feedback.html">Feedback</a> |
+            <a href="about.html">About</a>
+        </nav>
+        <hr>
+    </header>
+  <main>
+    <h2>App Experience Feedback</h2>
+        <p>Website aur study experience behtar banane ke liye apna feedback share karein.</p>
+    <form action="/ysgb.js">
+        <ol>
+            <li>rate the website </li>
+            <label for="100">
+                <input type="radio" value="0" id="100" name="rating">0
+            </label>
+            <label for="101">
+                <input type="radio" value="1⭐" id="101" name="rating">1⭐
+            </label>
+            <label for="102">
+                <input type="radio" value="2⭐" id="102" name="rating">2⭐
+            </label>
+            <label for="103">
+                <input type="radio" value="3⭐" id="103" name="rating">3⭐
+            </label>
+            <label for="104">
+                <input type="radio" value="4⭐" id="104" name="rating">4⭐
+            </label>
+            <label for="105">
+                <input type="radio" value="5⭐" id="105" name="rating">5⭐
+            </label>
+            <br>
+            <li>
+                <textarea name="Feedback" placeholder="give me some valuable feedback"></textarea>
+            </li> 
+            <li>
+                    <p>What did you like most?</p>
+                    <label><input type="checkbox" name="liked" value="navigation"> Easy Navigation</label><br>
+                    <label><input type="checkbox" name="liked" value="topics-table"> Topics Table</label><br>
+                    <label><input type="checkbox" name="liked" value="videos"> Coding Videos &amp; Notes</label><br>
+                    <label><input type="checkbox" name="liked" value="forms"> Forms &amp; Layout</label>
+                </li>
+
+                <br>
+
+                <li>
+                    <label for="favorite-page">Which section was most helpful?</label>
+                    <select id="favorite-page" name="favorite_page">
+                        <option value="">-- Select a section --</option>
+                        <option value="home">Home</option>
+                        <option value="study">Study Hub</option>
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="java">Java</option>
+                        <option value="python">Python</option>
+                        <option value="c++">c++</option>
+                    </select>
+                </li>
+
+                <br>
+
+                <li>
+                    <label for="bug-report">Any broken link or display issue?</label><br>
+                    <input type="text" id="bug-report" name="bug_report" placeholder="Optional: mention page name or issue">
+                </li>
+
+                <br>
+        </ol>
+        <br>
+        <input type="submit" value="submit">
+    </form>
+     <footer>
+        <hr>
+        <p><a href="feedback.html">Back to Feedback Hub</a> | <a href="index.html">Back to Home</a></p>
+    </footer>
+  </main>
+</body>
+</html>

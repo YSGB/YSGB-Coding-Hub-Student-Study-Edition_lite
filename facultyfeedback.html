@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Feedback</title>
+</head>
+<body>
+    <header>
+        <h3>Dear Student, Welcome to YSGB Coding Hub!</h3>
+        <p>Dear Student, Welcome! A Beginner-Friendly Coding Resource &amp; Study Portal for Students</p>
+        <hr>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="study.html">Study Hub</a> |
+            <a href="feedback.html">Feedback</a> |
+            <a href="about.html">About</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <h2>Faculty Feedback</h2>
+        <p>Teaching clarity, examples, aur learning support ke baare mein constructive feedback share karein.</p>
+
+        <form action="ysgb.js" method="get">
+            <ol>
+                <li>
+                    <label for="faculty-subject">Subject or Faculty Name:</label><br>
+                    <input type="text" id="faculty-subject" name="faculty_subject" placeholder="e.g., HTML / JavaScript / Teacher Name">
+                </li>
+
+                <br>
+
+                <li>
+                    <p>Rate teaching clarity:</p>
+                    <label><input type="radio" name="clarity" value="1"> 1&#11088;</label>
+                    <label><input type="radio" name="clarity" value="2"> 2&#11088;</label>
+                    <label><input type="radio" name="clarity" value="3"> 3&#11088;</label>
+                    <label><input type="radio" name="clarity" value="4"> 4&#11088;</label>
+                    <label><input type="radio" name="clarity" value="5"> 5&#11088;</label>
+                </li>
+
+                <br>
+
+                <li>
+                    <p>What helped you learn better?</p>
+                    <label><input type="checkbox" name="helpful_aspects" value="clear-explanations"> Clear Explanations</label><br>
+                    <label><input type="checkbox" name="helpful_aspects" value="practical-examples"> Practical Examples</label><br>
+                    <label><input type="checkbox" name="helpful_aspects" value="doubt-support"> Doubt Support</label><br>
+                    <label><input type="checkbox" name="helpful_aspects" value="good-pace"> Comfortable Pace</label>
+                </li>
+
+                <br>
+
+                <li>
+                    <label for="faculty-comments">Suggestions or comments:</label><br>
+                    <textarea id="faculty-comments" name="faculty_comments" rows="4" cols="40" placeholder="Share helpful and respectful feedback"></textarea>
+                </li>
+            </ol>
+
+            <br>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p><a href="index.html">Back to Home</a></p>
+    </footer>
+</body>
+</html>
